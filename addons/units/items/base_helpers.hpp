@@ -111,6 +111,13 @@ class CLASS(Unit_Garment_RS_Base): I_Soldier_02_F {
     nakedUniform = QCLASS(Underwear_GreenLogo);
 };
 
+// Garment - Tank top
+class I_E_Uniform_01_tanktop_F;
+class CLASS(Unit_Garment_TT_Base): I_E_Uniform_01_tanktop_F {
+    MACRO_BASE_CLASS_COMMON;
+    nakedUniform = QCLASS(Underwear_GreenLogo);
+};
+
 // Polo - Tactical Pants
 class B_RangeMaster_F;
 class CLASS(Unit_Polo_TP_Base): B_RangeMaster_F {

@@ -55,3 +55,12 @@ class CLASS(Uniform_Base_Floral): CLASS(Uniform_Base) {
         mass = 40;
     };
 };
+class CLASS(Uniform_Base_Tank_Top): CLASS(Uniform_Base) {
+    model = "\A3\Characters_F\Common\Suitpacks\suitpack_blufor_diver.p3d";
+
+    class ItemInfo: UniformItem {
+        uniformModel = "-";
+        containerClass = "Supply40";
+        mass = 40;
+    };
+};

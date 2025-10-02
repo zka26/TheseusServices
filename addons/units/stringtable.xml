@@ -549,6 +549,90 @@
             <German>Kampfkleidung, kurz (Hellbraun, Hellbraun, Hellbraun)</German>
             <Japanese>戦闘ガーメント 袖まくり (黄褐、黄褐、黄褐)</Japanese>
         </Key>
+		        <Key ID="STR_TACS_Units_Uniform_Garment_TT_BS_BP_BB">
+            <English>Combat Garment Tank Top (Black, Black, Black)</English>
+            <French>Tenue de combat débardeur (Noir, Noir, Noir)</French>
+            <German>Kampfkleidung, ärmellos (Schwarz, Schwarz, Schwarz)</German>
+            <Japanese>戦闘ガーメント タンクトップ (黒、黒、黒)</Japanese>
+        </Key>
+        <Key ID="STR_TACS_Units_Uniform_Garment_TT_BS_GP_BB">
+            <English>Combat Garment Tank Top (Black, Green, Black)</English>
+            <French>Tenue de combat débardeur (Noir, Vert, Noir)</French>
+            <German>Kampfkleidung, ärmellos (Schwarz, Grün, Schwarz)</German>
+            <Japanese>戦闘ガーメント タンクトップ (黒、緑、黒)</Japanese>
+        </Key>
+        <Key ID="STR_TACS_Units_Uniform_Garment_TT_ES_BP_BB">
+            <English>Combat Garment Tank Top (Grey, Black, Black)</English>
+            <French>Tenue de combat débardeur (Gris, Noir, Noir)</French>
+            <German>Kampfkleidung, ärmellos (Grau, Schwarz, Schwarz)</German>
+            <Japanese>戦闘ガーメント タンクトップ (灰、黒、黒)</Japanese>
+        </Key>
+        <Key ID="STR_TACS_Units_Uniform_Garment_TT_ES_EP_TB">
+            <English>Combat Garment Tank Top (Grey, Grey, Tan)</English>
+            <French>Tenue de combat débardeur (Gris, Gris, Beige)</French>
+            <German>Kampfkleidung, ärmellos (Grau, Grau, Hellbraun)</German>
+            <Japanese>戦闘ガーメント タンクトップ (灰、灰、黄褐)</Japanese>
+        </Key>
+        <Key ID="STR_TACS_Units_Uniform_Garment_TT_ES_GP_BB">
+            <English>Combat Garment Tank Top (Grey, Green, Black)</English>
+            <French>Tenue de combat débardeur (Gris, Vert, Noir)</French>
+            <German>Kampfkleidung, ärmellos (Grau, Grün, Schwarz)</German>
+            <Japanese>戦闘ガーメント タンクトップ (灰、灰、黒)</Japanese>
+        </Key>
+        <Key ID="STR_TACS_Units_Uniform_Garment_TT_GS_BP_BB">
+            <English>Combat Garment Tank Top (Green, Black, Black)</English>
+            <French>Tenue de combat débardeur (Vert, Noir, Noir)</French>
+            <German>Kampfkleidung, ärmellos (Grün, Schwarz, Schwarz)</German>
+            <Japanese>戦闘ガーメント タンクトップ (緑、黒、黒)</Japanese>
+        </Key>
+        <Key ID="STR_TACS_Units_Uniform_Garment_TT_GS_EP_TB">
+            <English>Combat Garment Tank Top (Green, Grey, Tan)</English>
+            <French>Tenue de combat débardeur (Vert, Gris, Beige)</French>
+            <German>Kampfkleidung, ärmellos (Grün, Grau, Hellbraun)</German>
+            <Japanese>戦闘ガーメント タンクトップ (緑、灰、黄褐)</Japanese>
+        </Key>
+        <Key ID="STR_TACS_Units_Uniform_Garment_TT_GS_GP_BB">
+            <English>Combat Garment Tank Top (Green, Green, Black)</English>
+            <French>Tenue de combat débardeur (Vert, Vert, Noir)</French>
+            <German>Kampfkleidung, ärmellos (Grün, Grün, Schwarz)</German>
+            <Japanese>戦闘ガーメント タンクトップ (緑、緑、黒)</Japanese>
+        </Key>
+        <Key ID="STR_TACS_Units_Uniform_Garment_TT_GS_TP_TB">
+            <English>Combat Garment Tank Top (Green, Tan, Tan)</English>
+            <French>Tenue de combat débardeur (Vert, Beige, Beige)</French>
+            <German>Kampfkleidung, ärmellos (Grün, Hellbraun, Hellbraun)</German>
+            <Japanese>戦闘ガーメント タンクトップ (緑、黄褐、黄褐)</Japanese>
+        </Key>
+        <Key ID="STR_TACS_Units_Uniform_Garment_TT_OS_EP_TB">
+            <English>Combat Garment Tank Top (Brown, Grey, Tan)</English>
+            <French>Tenue de combat débardeur (Marron, Gris, Beige)</French>
+            <German>Kampfkleidung, ärmellos (Braun, Grau, Hellbraun)</German>
+            <Japanese>戦闘ガーメント タンクトップ (茶、灰、黄褐)</Japanese>
+        </Key>
+        <Key ID="STR_TACS_Units_Uniform_Garment_TT_OS_TP_TB">
+            <English>Combat Garment Tank Top (Brown, Tan, Tan)</English>
+            <French>Tenue de combat débardeur (Marron, Beige, Beige)</French>
+            <German>Kampfkleidung, ärmellos (Braun, Hellbraun, Hellbraun)</German>
+            <Japanese>戦闘ガーメント タンクトップ (茶、黄褐、黄褐)</Japanese>
+        </Key>
+        <Key ID="STR_TACS_Units_Uniform_Garment_TT_TS_BP_BB">
+            <English>Combat Garment Tank Top (Tan, Black, Black)</English>
+            <French>Tenue de combat débardeur (Beige, Noir, Noir)</French>
+            <German>Kampfkleidung, ärmellos (Hellbraun, Schwarz, Schwarz)</German>
+            <Japanese>戦闘ガーメント タンクトップ (黄褐、黒、黒)</Japanese>
+        </Key>
+        <Key ID="STR_TACS_Units_Uniform_Garment_TT_TS_GP_BB">
+            <English>Combat Garment Tank Top (Tan, Green, Black)</English>
+            <French>Tenue de combat débardeur (Beige, Vert, Noir)</French>
+            <German>Kampfkleidung, ärmellos (Hellbraun, Grün, Schwarz)</German>
+            <Japanese>戦闘ガーメント タンクトップ (黄褐、緑、黒)</Japanese>
+        </Key>
+        <Key ID="STR_TACS_Units_Uniform_Garment_TT_TS_TP_TB">
+            <English>Combat Garment Tank Top (Tan, Tan, Tan)</English>
+            <French>Tenue de combat débardeur (Beige, Beige, Beige)</French>
+            <German>Kampfkleidung, ärmellos (Hellbraun, Hellbraun, Hellbraun)</German>
+            <Japanese>戦闘ガーメント タンクトップ (黄褐、黄褐、黄褐)</Japanese>
+        </Key>
         <Key ID="STR_TACS_Units_Uniform_HeliPilotCoveralls_Black">
             <English>Heli Pilot Coveralls (Black)</English>
         </Key>

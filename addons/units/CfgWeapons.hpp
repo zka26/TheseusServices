@@ -12,6 +12,7 @@ class CfgWeapons {
     #include "uniforms\floral_shorts.hpp"
     #include "uniforms\garment_long.hpp"
     #include "uniforms\garment_rolled.hpp"
+    #include "uniforms\garment_tanktop.hpp"
     #include "uniforms\heli_pilot_coveralls.hpp"
     #include "uniforms\plaid_jeans.hpp"
     #include "uniforms\plaid_shorts.hpp"
